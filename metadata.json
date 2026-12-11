@@ -1,0 +1,6 @@
+{
+  "name": "Vice Horizon VI — Leonida Open World",
+  "description": "Open-world 3D action sandbox inspired by Vice City and Leonida with dual playable protagonists, realistic vehicle physics, UE5-inspired lighting, and a full GPS map system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
